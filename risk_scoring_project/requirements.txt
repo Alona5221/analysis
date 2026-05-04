@@ -1,0 +1,9 @@
+pandas
+numpy
+sqlalchemy
+pymysql
+PyYAML
+scikit-learn
+lightgbm
+joblib
+tqdm
