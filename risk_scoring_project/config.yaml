@@ -1,0 +1,34 @@
+database:
+  host: "127.0.0.1"
+  port: 3306
+  user: "root"
+  password: ""
+  database: "realdata"
+  charset: "utf8mb4"
+
+runtime:
+  batch_size: 5000
+  log_dir: "artifacts/logs"
+  export_dir: "artifacts/exports"
+  model_dir: "artifacts/models"
+
+scoring:
+  max_base_score: 85
+  max_graph_score: 25
+  final_score_max: 100
+  graph_neighbor_factor: 0.18
+  single_neighbor_max_contribution: 8
+  edge_weights:
+    ResolvesTo: 0.90
+    SslCertSan: 0.85
+    Subdomain: 0.70
+    PlatformRecommend: 0.30
+
+ml:
+  min_positive_samples: 100
+  min_negative_samples: 100
+  min_total_samples: 300
+  rule_graph_weight_initial: 0.60
+  ml_weight_initial: 0.40
+  random_state: 42
+  test_size: 0.25
